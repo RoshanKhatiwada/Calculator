@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Estimate the construction cost of an investment property using an interactive calculator."
+    >
+
+    <title>
+        Construction Cost Calculator | Duo Tax Redesign
+    </title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <main class="page-shell">
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="hero-section">
+
+            <div class="container hero-layout">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        Property Construction Tool
+                    </span>
+
+                    <h1>
+                        Construction Cost Calculator
+                    </h1>
+
+                    <p>
+                        Estimate the potential construction cost of your
+                        investment property in a few simple steps.
+                    </p>
+
+                    <a
+                        href="#calculator"
+                        class="hero-link"
+                    >
+                        Start your estimate
+                        <span>↓</span>
+                    </a>
+
+                </div>
+
+                <div
+                    class="hero-visual"
+                    aria-hidden="true"
+                >
+
+                    <div class="visual-card visual-card-main">
+
+                        <div class="visual-icon">
+                            🏠
+                        </div>
+
+                        <div class="visual-lines">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                    </div>
+
+                    <div class="visual-card visual-card-small">
+
+                        <span class="visual-chart-bar bar-one"></span>
+                        <span class="visual-chart-bar bar-two"></span>
+                        <span class="visual-chart-bar bar-three"></span>
+
+                    </div>
+
+                    <div class="visual-badge">
+
+                        <span class="visual-badge-icon">
+                            ✓
+                        </span>
+
+                        Instant estimate
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+             CALCULATOR
+        ========================== -->
+
+        <section
+            id="calculator"
+            class="calculator-section"
+        >
+
+            <div class="container">
+
+                <div class="calculator-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            Construction Estimate
+                        </span>
+
+                        <h2>
+                            Tell us about your project
+                        </h2>
+
+                        <p>
+                            Complete the information below to generate
+                            an indicative construction cost estimate.
+                        </p>
+
+                    </div>
+
+                    <button
+                        id="resetCalculator"
+                        type="button"
+                        class="reset-button"
+                    >
+                        Reset Calculator
+                    </button>
+
+                </div>
+
+                <div class="calculator-layout">
+
+                    <form
+                        id="constructionCalculator"
+                        class="calculator-form"
+                        novalidate
+                    >
+
+                        <!-- =========================
+                             STEP 1
+                        ========================== -->
+
+                        <section class="form-card">
+
+                            <div class="form-card-heading">
+
+                                <span class="step-number">
+                                    1
+                                </span>
+
+                                <div>
+
+                                    <h3>
+                                        Property Details
+                                    </h3>
+
+                                    <p>
+                                        Choose the property type,
+                                        location and expected completion year.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="form-grid">
+
+                                <!-- Property Type -->
+
+                                <div class="form-group">
+
+                                    <label for="propertyType">
+                                        Investment Property Type
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="propertyType"
+                                            name="propertyType"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select property type
+                                            </option>
+
+                                            <option value="granny-flat">
+                                                Granny Flat
+                                            </option>
+
+                                            <option value="house">
+                                                House
+                                            </option>
+
+                                            <option value="duplex">
+                                                Duplex
+                                            </option>
+
+                                            <option value="townhouse">
+                                                Townhouse
+                                            </option>
+
+                                            <option value="apartment">
+                                                Apartment
+                                            </option>
+
+                                            <option value="commercial">
+                                                Commercial Property
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Completion Year -->
+
+                                <div class="form-group">
+
+                                    <label for="completionYear">
+                                        Year of Completion
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="completionYear"
+                                            name="completionYear"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select completion year
+                                            </option>
+
+                                            <option value="2026">2026</option>
+                                            <option value="2027">2027</option>
+                                            <option value="2028">2028</option>
+                                            <option value="2029">2029</option>
+                                            <option value="2030">2030</option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- State -->
+
+                                <div class="form-group">
+
+                                    <label for="state">
+                                        State or Territory
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="state"
+                                            name="state"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select state or territory
+                                            </option>
+
+                                            <option value="nsw">
+                                                New South Wales
+                                            </option>
+
+                                            <option value="vic">
+                                                Victoria
+                                            </option>
+
+                                            <option value="qld">
+                                                Queensland
+                                            </option>
+
+                                            <option value="wa">
+                                                Western Australia
+                                            </option>
+
+                                            <option value="sa">
+                                                South Australia
+                                            </option>
+
+                                            <option value="tas">
+                                                Tasmania
+                                            </option>
+
+                                            <option value="act">
+                                                Australian Capital Territory
+                                            </option>
+
+                                            <option value="nt">
+                                                Northern Territory
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Build Type -->
+
+                                <div class="form-group">
+
+                                    <label for="buildType">
+                                        Build Type
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="buildType"
+                                            name="buildType"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select build type
+                                            </option>
+
+                                            <option value="new-build">
+                                                New Build
+                                            </option>
+
+                                            <option value="extension">
+                                                Extension
+                                            </option>
+
+                                            <option value="renovation">
+                                                Renovation
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </section>                        <!-- =========================
+                             STEP 2
+                        ========================== -->
+
+                        <section class="form-card">
+
+                            <div class="form-card-heading">
+
+                                <span class="step-number">
+                                    2
+                                </span>
+
+                                <div>
+
+                                    <h3>
+                                        Building Specifications
+                                    </h3>
+
+                                    <p>
+                                        Enter the size and layout details
+                                        of the proposed construction.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="form-grid">
+
+                                <!-- Floor Area -->
+
+                                <div class="form-group form-group-wide">
+
+                                    <label for="floorArea">
+                                        Floor Area
+                                    </label>
+
+                                    <div class="input-with-suffix">
+
+                                        <input
+                                            id="floorArea"
+                                            name="floorArea"
+                                            type="number"
+                                            min="40"
+                                            max="700"
+                                            step="1"
+                                            placeholder="Enter floor area"
+                                            required
+                                        >
+
+                                        <span>m²</span>
+
+                                    </div>
+
+                                    <small class="field-help">
+                                        Enter a value between
+                                        40 m² and 700 m².
+                                    </small>
+
+                                </div>
+
+                                <!-- Bedrooms -->
+
+                                <div class="form-group">
+
+                                    <label for="bedrooms">
+                                        Bedrooms
+                                    </label>
+
+                                    <input
+                                        id="bedrooms"
+                                        name="bedrooms"
+                                        type="number"
+                                        min="1"
+                                        max="12"
+                                        placeholder="Enter bedrooms"
+                                        required
+                                    >
+
+                                </div>
+
+                                <!-- Bathrooms -->
+
+                                <div class="form-group">
+
+                                    <label for="bathrooms">
+                                        Bathrooms
+                                    </label>
+
+                                    <input
+                                        id="bathrooms"
+                                        name="bathrooms"
+                                        type="number"
+                                        min="1"
+                                        max="10"
+                                        placeholder="Enter bathrooms"
+                                        required
+                                    >
+
+                                </div>
+
+                                <!-- Floors -->
+
+                                <div class="form-group">
+
+                                    <label for="floors">
+                                        Number of Floors
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="floors"
+                                            name="floors"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select number of floors
+                                            </option>
+
+                                            <option value="1">
+                                                1 Floor
+                                            </option>
+
+                                            <option value="2">
+                                                2 Floors
+                                            </option>
+
+                                            <option value="3">
+                                                3 Floors
+                                            </option>
+
+                                            <option value="4">
+                                                4 Floors
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Garage -->
+
+                                <div class="form-group">
+
+                                    <label for="garageSpaces">
+                                        Garage Spaces
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="garageSpaces"
+                                            name="garageSpaces"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select garage spaces
+                                            </option>
+
+                                            <option value="0">
+                                                No Garage
+                                            </option>
+
+                                            <option value="1">
+                                                1 Space
+                                            </option>
+
+                                            <option value="2">
+                                                2 Spaces
+                                            </option>
+
+                                            <option value="3">
+                                                3 Spaces
+                                            </option>
+
+                                            <option value="4">
+                                                4 Spaces
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </section>                        <!-- =========================
+                             STEP 3
+                        ========================== -->
+
+                        <section class="form-card">
+
+                            <div class="form-card-heading">
+
+                                <span class="step-number">
+                                    3
+                                </span>
+
+                                <div>
+
+                                    <h3>
+                                        Materials & Finish
+                                    </h3>
+
+                                    <p>
+                                        Select the finish level and major
+                                        construction inclusions.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="form-grid">
+
+                                <!-- Finish Level -->
+
+                                <fieldset class="form-group form-group-wide">
+
+                                    <legend>
+                                        Finish Level
+                                    </legend>
+
+                                    <div class="choice-grid">
+
+                                        <!-- Economy -->
+
+                                        <label class="choice-card">
+
+                                            <input
+                                                type="radio"
+                                                name="finishLevel"
+                                                value="economy"
+                                            >
+
+                                            <span class="choice-card-content">
+
+                                                <strong>
+                                                    Economy
+                                                </strong>
+
+                                                <small>
+                                                    Practical finishes with
+                                                    standard fixtures.
+                                                </small>
+
+                                            </span>
+
+                                        </label>
+
+                                        <!-- Standard -->
+
+                                        <label class="choice-card">
+
+                                            <input
+                                                type="radio"
+                                                name="finishLevel"
+                                                value="standard"
+                                            >
+
+                                            <span class="choice-card-content">
+
+                                                <strong>
+                                                    Standard
+                                                </strong>
+
+                                                <small>
+                                                    Balanced quality and
+                                                    affordability.
+                                                </small>
+
+                                            </span>
+
+                                        </label>
+
+                                        <!-- Premium -->
+
+                                        <label class="choice-card">
+
+                                            <input
+                                                type="radio"
+                                                name="finishLevel"
+                                                value="premium"
+                                            >
+
+                                            <span class="choice-card-content">
+
+                                                <strong>
+                                                    Premium
+                                                </strong>
+
+                                                <small>
+                                                    Higher quality finishes,
+                                                    fittings and appliances.
+                                                </small>
+
+                                            </span>
+
+                                        </label>
+
+                                        <!-- Luxury -->
+
+                                        <label class="choice-card">
+
+                                            <input
+                                                type="radio"
+                                                name="finishLevel"
+                                                value="luxury"
+                                            >
+
+                                            <span class="choice-card-content">
+
+                                                <strong>
+                                                    Luxury
+                                                </strong>
+
+                                                <small>
+                                                    Bespoke finishes with
+                                                    premium materials.
+                                                </small>
+
+                                            </span>
+
+                                        </label>
+
+                                    </div>
+
+                                </fieldset>
+
+                                <!-- External Walls -->
+
+                                <div class="form-group">
+
+                                    <label for="externalWalls">
+                                        External Wall Type
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="externalWalls"
+                                            name="externalWalls"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select external wall type
+                                            </option>
+
+                                            <option value="brick-veneer">
+                                                Brick Veneer
+                                            </option>
+
+                                            <option value="double-brick">
+                                                Double Brick
+                                            </option>
+
+                                            <option value="timber">
+                                                Timber Cladding
+                                            </option>
+
+                                            <option value="rendered">
+                                                Rendered Masonry
+                                            </option>
+
+                                            <option value="concrete">
+                                                Concrete
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Roof Type -->
+
+                                <div class="form-group">
+
+                                    <label for="roofType">
+                                        Roof Type
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="roofType"
+                                            name="roofType"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select roof type
+                                            </option>
+
+                                            <option value="colorbond">
+                                                Colorbond
+                                            </option>
+
+                                            <option value="concrete-tile">
+                                                Concrete Tile
+                                            </option>
+
+                                            <option value="terracotta">
+                                                Terracotta Tile
+                                            </option>
+
+                                            <option value="flat-roof">
+                                                Flat Roof
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Air Conditioning -->
+
+                                <div class="form-group">
+
+                                    <label for="airConditioning">
+                                        Air Conditioning
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="airConditioning"
+                                            name="airConditioning"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select air conditioning
+                                            </option>
+
+                                            <option value="none">
+                                                None
+                                            </option>
+
+                                            <option value="split">
+                                                Split System
+                                            </option>
+
+                                            <option value="ducted">
+                                                Ducted System
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Solar Panels -->
+
+                                <div class="form-group">
+
+                                    <label for="solarPanels">
+                                        Solar Panels
+                                    </label>
+
+                                    <div class="select-wrapper">
+
+                                        <select
+                                            id="solarPanels"
+                                            name="solarPanels"
+                                            required
+                                        >
+
+                                            <option
+                                                value=""
+                                                selected
+                                                disabled
+                                            >
+                                                Select solar panel option
+                                            </option>
+
+                                            <option value="no">
+                                                No
+                                            </option>
+
+                                            <option value="yes">
+                                                Yes
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+                        <div
+                            id="formError"
+                            class="form-error"
+                            role="alert"
+                            aria-live="polite"
+                        ></div>
+
+                        <button
+                            id="calculateButton"
+                            type="submit"
+                            class="calculate-button"
+                        >
+
+                            <span>
+                                Calculate Estimate
+                            </span>
+
+                            <span aria-hidden="true">
+                                →
+                            </span>
+
+                        </button>
+
+                    </form>                    <aside
+                        class="results-panel"
+                        aria-labelledby="estimateHeading"
+                    >
+
+                        <!-- =========================
+                             ESTIMATE CARD
+                        ========================== -->
+
+                        <div class="estimate-card">
+
+                            <div class="estimate-card-top">
+
+                                <div>
+
+                                    <span class="estimate-label">
+                                        Indicative Construction Cost
+                                    </span>
+
+                                    <h2 id="estimateHeading">
+                                        Your Estimated Cost
+                                    </h2>
+
+                                </div>
+
+                                <span class="estimate-status">
+                                    Complete Form
+                                </span>
+
+                            </div>
+
+                            <div
+                                id="estimatedCost"
+                                class="estimated-cost"
+                                aria-live="polite"
+                            >
+                                —
+                            </div>
+
+                            <p class="estimated-range">
+
+                                Estimated Range:
+
+                                <strong id="estimatedRange">
+                                    —
+                                </strong>
+
+                            </p>
+
+                            <div class="estimate-metric-grid">
+
+                                <div class="estimate-metric">
+
+                                    <span>
+                                        Cost per m²
+                                    </span>
+
+                                    <strong id="costPerSquareMetre">
+                                        —
+                                    </strong>
+
+                                </div>
+
+                                <div class="estimate-metric">
+
+                                    <span>
+                                        Floor Area
+                                    </span>
+
+                                    <strong id="summaryFloorArea">
+                                        —
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- =========================
+                             COST BREAKDOWN
+                        ========================== -->
+
+                        <div class="breakdown-card">
+
+                            <div class="card-heading-row">
+
+                                <h3>
+                                    Cost Breakdown
+                                </h3>
+
+                                <span>
+                                    AUD
+                                </span>
+
+                            </div>
+
+                            <div class="breakdown-list">
+
+                                <div class="breakdown-row">
+
+                                    <span>
+                                        Base Construction
+                                    </span>
+
+                                    <strong id="baseConstructionCost">
+                                        —
+                                    </strong>
+
+                                </div>
+
+                                <div class="breakdown-row">
+
+                                    <span>
+                                        Building Features
+                                    </span>
+
+                                    <strong id="featureCost">
+                                        —
+                                    </strong>
+
+                                </div>
+
+                                <div class="breakdown-row">
+
+                                    <span>
+                                        Site Allowance
+                                    </span>
+
+                                    <strong id="siteAllowance">
+                                        —
+                                    </strong>
+
+                                </div>
+
+                                <div class="breakdown-row">
+
+                                    <span>
+                                        Contingency
+                                    </span>
+
+                                    <strong id="contingencyCost">
+                                        —
+                                    </strong>
+
+                                </div>
+
+                                <div class="breakdown-row breakdown-total">
+
+                                    <span>
+                                        Total Estimated Cost
+                                    </span>
+
+                                    <strong id="totalEstimatedCost">
+                                        —
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- =========================
+                             ACTION CARD
+                        ========================== -->
+
+                        <div class="action-card">
+
+                            <h3>
+                                Need a Detailed Estimate?
+                            </h3>
+
+                            <p>
+                                Speak with a construction estimation
+                                specialist for a more detailed assessment
+                                of your project.
+                            </p>
+
+                            <button
+                                id="downloadEstimate"
+                                class="action-button action-button-primary"
+                                type="button"
+                                disabled
+                            >
+                                Download Estimate
+                            </button>
+
+                            <a
+                                href="#contact"
+                                class="action-button action-button-secondary"
+                            >
+                                Request Professional Report
+                            </a>
+
+                        </div>
+
+                        <p class="estimate-disclaimer">
+                            This calculator provides an indicative
+                            estimate only. Actual construction costs
+                            may vary depending on design, site
+                            conditions, labour, materials and market
+                            conditions.
+                        </p>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+             HOW IT WORKS
+        ========================== -->
+
+        <section class="explanation-section">
+
+            <div class="container">
+
+                <div class="explanation-card">
+
+                    <div class="explanation-heading">
+
+                        <span class="section-label">
+                            Estimate Methodology
+                        </span>
+
+                        <h2>
+                            How Your Estimate Is Calculated
+                        </h2>
+
+                        <p>
+                            The calculator combines your project size,
+                            location, specifications and selected finish
+                            level to produce an indicative construction
+                            cost.
+                        </p>
+
+                    </div>
+
+                    <div class="explanation-grid">
+
+                        <article class="explanation-item">
+
+                            <span class="explanation-number">
+                                01
+                            </span>
+
+                            <h3>
+                                Property & Location
+                            </h3>
+
+                            <p>
+                                Property type and location influence
+                                labour rates, material pricing and
+                                regional construction costs.
+                            </p>
+
+                        </article>
+
+                        <article class="explanation-item">
+
+                            <span class="explanation-number">
+                                02
+                            </span>
+
+                            <h3>
+                                Size & Configuration
+                            </h3>
+
+                            <p>
+                                Floor area, bedrooms, bathrooms,
+                                garage spaces and building levels
+                                determine the overall project size.
+                            </p>
+
+                        </article>
+
+                        <article class="explanation-item">
+
+                            <span class="explanation-number">
+                                03
+                            </span>
+
+                            <h3>
+                                Materials & Features
+                            </h3>
+
+                            <p>
+                                Finish level, roofing, wall type,
+                                air conditioning and solar options
+                                further refine the estimate.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>        <!-- =========================
+             CONTACT SECTION
+        ========================== -->
+
+        <section
+            id="contact"
+            class="contact-section"
+        >
+
+            <div class="container contact-layout">
+
+                <div>
+
+                    <span class="section-label section-label-light">
+                        Professional Support
+                    </span>
+
+                    <h2>
+                        Need a More Accurate Construction Estimate?
+                    </h2>
+
+                    <p>
+                        Contact the Duo Tax team for a detailed
+                        construction cost assessment tailored
+                        to your investment property and project
+                        requirements.
+                    </p>
+
+                </div>
+
+                <a
+                    href="mailto:info@duotax.com.au"
+                    class="contact-button"
+                >
+                    Contact Duo Tax
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
