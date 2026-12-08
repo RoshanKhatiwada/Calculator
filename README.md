@@ -1,2 +1,2 @@
 # Calculator
-A simple and user-friendly Calculator application designed to perform basic arithmetic operations, including addition, subtraction, multiplication, and division. Features an intuitive interface for quick and easy calculations.
+A responsive Construction Cost Calculator designed to estimate building costs based on property specifications, location, floor area, and construction preferences. Features dynamic cost estimation, detailed cost breakdowns, and a user-friendly interface.
